@@ -1,1 +1,3 @@
-# Melbourne_Equity
+# A Look at Melbourne's Equity
+
+And to think it all started with some simple exam marking...
