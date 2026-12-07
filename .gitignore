@@ -1,0 +1,10 @@
+.DS_Store
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# Excel lock files
+~$*
+# Rendered output
+reporting/*_files/
+reporting/*.html

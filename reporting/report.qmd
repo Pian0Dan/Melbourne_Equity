@@ -1,0 +1,19 @@
+# A Look at Melbourne's Equity
+
+## Data definition
+
+SEIFA data sourced from ABS 2021 census data, filtered to only show Melbourne suburbs.
+
+Melbourne suburbs defined as all suburbs contained within metro Melbourn LGAs.
+
+Focusing on decile scores reconstructed from rankings of suburbs only contained within Metro Melbourne.
+
+Braeside (suburb in Kingston) is dropped, as it is missing records across the score data.
+
+## IDA
+
+- No missings (aside from Braeside)
+
+
+## EDA
+
